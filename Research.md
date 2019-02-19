@@ -19,5 +19,10 @@ First, Git must be downloaded and run in the intended operating system. Git comm
 * _git status_ : Informs about modified files in repository.
 * _git reset_ : Used for discarding changes. Discards all local changes if used with '-hard HEAD', and discards changes between a specified commit to head using '-hard commit'
 
+`In the work and in my personal projects, I have already been working with Git as a version control management tool. I am familiar with many commands, however I mostly use GUI(SourceTree) in the projects I am working, because it is easier to see changes and perform operations with the remote.`
 
 ## 2. DBpedia and Wikidata
+Both are open knowledge base and built around Wikipedia. DBpedia is fed by Wikipedia and generates Linked Open Data whereas Wikidata creates Linked Open Data to feed Wikipedia documents.
+Linked Open Data can be accessed with `SPARQL `query service endpoints which are HTTP based web service.
+
+`Further research and tests with the SPARQL are required.`
