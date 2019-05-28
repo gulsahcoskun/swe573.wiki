@@ -96,13 +96,22 @@ You can add a new material by giving title, description and image. All fields ar
 
 ## 8. Create - update content page
 
+Contents can be controlled in this page. You can add new content to a material, update or delete.  
+
 ![c-con](https://github.com/gulsahcoskun/swe573/blob/master/documents/user-guide/create-contents.PNG)
+
+In order to add a content, you should provide title, image, explanation and make Wikidata search by typing content related keywords and add these keywords. When all fields are filled, then you can click the button below and create the content.  
 
 ![add-con](https://github.com/gulsahcoskun/swe573/blob/master/documents/user-guide/add-content.PNG)
 
 ## 9. Create - update question page
 
+Content related questions can be managed in this page. You can add new question to content, update or delete existing ones.  
+
 ![c-ques](https://github.com/gulsahcoskun/swe573/blob/master/documents/user-guide/create-questions.PNG)
+
+In order to add a question, you should provide the text of the question and the options.
+Only one true option is valid and no option is not accepted.  
 
 ![add-quest](https://github.com/gulsahcoskun/swe573/blob/master/documents/user-guide/add-question.PNG)
 
@@ -110,11 +119,21 @@ You can add a new material by giving title, description and image. All fields ar
 
 ## 10. Track as student page
 
+You can track your progress as a student. 
+In the pie chart you can see the materials taken by you with the ratio of completion.
+Below the chart, the table enables you to have more detailed information about your progress. 
+In each content of the material you can see your success ratio. If you tried to complete a content more than once than the ratio decreases.   
+
 ![track-s](https://github.com/gulsahcoskun/swe573/blob/master/documents/user-guide/track-as-student.PNG)
 
 
 
 ## 11. Track as teacher page
+
+You can track your progress as a teacher. 
+In the pie chart you can see the materials created by you with the number of students taken it.
+Below the chart, the table enables you to have more detailed information about your learners' progress. 
+In each content of the material you can see their success ratio. If they tried to complete a content more than once, then the average of their ratio decreases.  
 
 ![track-t](https://github.com/gulsahcoskun/swe573/blob/master/documents/user-guide/track-as-teacher.PNG)
 
