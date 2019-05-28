@@ -9,4 +9,8 @@ Index of the wikis:
     2.2. Wikidata and DBpedia Research
 3. Requirements Document
 4. Design Documents
+5. Continuous Integration with CircleCI
+6. Deployment Guide
+7. Mockup
+8. User Guide
 
