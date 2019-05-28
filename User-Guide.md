@@ -96,7 +96,7 @@ You can add a new material by giving title, description and image. All fields ar
 
 ## 8. Create - update content page
 
-Contents can be controlled in this page. You can add new content to a material, update or delete.  
+Contents can be controlled in this page. It is accessed by clicking Details in the selected material. You can add new content to a material, update or delete.  
 
 ![c-con](https://github.com/gulsahcoskun/swe573/blob/master/documents/user-guide/create-contents.PNG)
 
@@ -106,7 +106,7 @@ In order to add a content, you should provide title, image, explanation and make
 
 ## 9. Create - update question page
 
-Content related questions can be managed in this page. You can add new question to content, update or delete existing ones.  
+Content related questions can be managed in this page. It is accessed by clicking Details in the selected content. You can add new question to content, update or delete existing ones.  
 
 ![c-ques](https://github.com/gulsahcoskun/swe573/blob/master/documents/user-guide/create-questions.PNG)
 
