@@ -10,4 +10,3 @@ Index of the wikis:
 3. Requirements Document
 4. Design Documents
 
-Project Mock-up: [Mock-up Screens](https://github.com/gulsahcoskun/swe573/blob/master/g-learn-mockup-screens.zip)
